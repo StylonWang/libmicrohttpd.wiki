@@ -1,1 +1,1 @@
-This is a fork I needed to do for my own projects, which requires a mini web browser in embedded Linux to serve files through HTTP protocol.
+This is a fork I do for my own projects, which requires a mini web browser in embedded Linux to serve files through HTTP protocol.
